@@ -1,0 +1,22 @@
+[
+  {
+    "Type": "Developer",
+    "Id": 1,
+    "FirstName": "Yusef",
+    "LastName": "Numan",
+    "Country": "Jordan",
+    "Gender": "Male",
+    "JoinDate": "2024-01-01",
+    "Salary": 1200
+  },
+  {
+    "Type": "HR",
+    "Id": 2,
+    "FirstName": "Ali",
+    "LastName": "Ahmad",
+    "Country": "Jordan",
+    "Gender": "Male",
+    "JoinDate": "2023-06-01",
+    "Salary": 1000
+  }
+]
